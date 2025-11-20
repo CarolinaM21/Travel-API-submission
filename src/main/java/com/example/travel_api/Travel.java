@@ -75,7 +75,7 @@ public class Travel {
     }
 
     public void setDate (LocalDate date) {
-        this.date = date;
+        this.date = date; 
     }
 
     public void setLocation (String location) {
